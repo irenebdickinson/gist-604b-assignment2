@@ -1,93 +1,51 @@
-# gist-604b-assignment2
-GIST 604B Assignment 2: QGIS Desktop GIS Projects
+# QGIS Desktop GIS Projects
 
-Overview:
-This repository demonstrates basic skills in QGIS. It shows project files and map screenshots created by me corresponding to tutorials under the same name. Each tutorial has a saved .qgz file in the Projects folder and .png screenshot in the Outputs folder. 
+**Student:** Irene Dickinson
+**Course:** GIST 604B – Open Source GIS
+**Module:** [Module 2 – QGIS Desktop GIS]
+**University of Arizona**
 
-The skills practiced here  include map composition, coordinate reference system management, attribute table editing and querying, importing tabular data, vector and raster styling, terrain analysis, and attribute- and location-based joins and queries.
+## Project Description
+This project shows core desktop GIS skills in QGIS, built by working through ten tutorials from QGIS Tutorials and Tips. The work covers map composition, coordinate reference systems, attribute editing and queries, data import, vector and raster styling, terrain analysis, and attribute and spatial joins. Each tutorial has a saved QGIS project file and an exported map screenshot.
 
-Software Environment:
+## Tools and Technologies
+- **QGIS** 4.2.3 "Belém do Pará" (no plugins)
+- **GDAL** (Clip Raster by Extent, hillshade, contours via the Processing Toolbox)
+- **USGS EarthExplorer** (GMTED2010 elevation data)
+- **Google Earth** (viewing exported KML)
+- Windows 10 Home
 
-QGIS Version: 
+## What I Did
+- Built map projects from scratch and designed print layouts with a title, legend, scale bar, and north arrow
+- Managed coordinate reference systems, including on-the-fly reprojection and saving layers to a new projection
+- Queried and edited data with the attribute table, expressions, and the Field Calculator
+- Imported CSV and spreadsheet data and created point layers from coordinate columns
+- Symbolized vector data (single, categorized, graduated, labels) and raster data (singleband pseudocolor, hillshade)
+- Performed attribute table joins, spatial joins, and spatial queries based on geometric relationships
+- Downloaded GMTED2010 elevation data, clipped it to an area of interest, generated hillshade and contour lines, smoothed the contours, and exported them to KML for Google Earth
 
-4.2.3
-"Belem do Para"
-No Plugins Used
+## Completed Tutorials
+| # | Tutorial |
+|---|----------|
+| 1 | [Making a Map](https://www.qgistutorials.com/en/docs/3/making_a_map.html) |
+| 2 | [Working With Projections](https://www.qgistutorials.com/en/docs/3/working_with_projections.html) |
+| 3 | [Working With Attributes](https://www.qgistutorials.com/en/docs/3/working_with_attributes.html) |
+| 4 | [Importing Spreadsheets or CSV Files](https://www.qgistutorials.com/en/docs/3/importing_spreadsheets_csv.html) |
+| 5 | [Basic Vector Styling](https://www.qgistutorials.com/en/docs/3/basic_vector_styling.html) |
+| 6 | [Basic Raster Styling and Analysis](https://www.qgistutorials.com/en/docs/3/raster_styling_and_analysis.html) |
+| 7 | [Performing Table Joins](https://www.qgistutorials.com/en/docs/3/performing_table_joins.html) |
+| 8 | [Performing Spatial Joins](https://www.qgistutorials.com/en/docs/3/performing_spatial_joins.html) |
+| 9 | [Performing Spatial Queries](https://www.qgistutorials.com/en/docs/3/performing_spatial_queries.html) |
+| 10 | [Working With Terrain](https://www.qgistutorials.com/en/docs/3/working_with_terrain.html) |
 
-Operating System:
+## How to View / Run
+- **View the maps:** open the `Outputs/` folder and click any `.png` to see the finished map in your browser.
+- **Open the projects:** install [QGIS](https://qgis.org) (version 4.2 or later recommended), clone or download this repository, and open any `.qgz` file in `Projects/`.
 
-Windows 10 Home
+## Repository Structure
+- `Projects/` – QGIS project files (`.qgz`), one per tutorial
+- `Outputs/` – exported map screenshots (`.png`), one per tutorial
+- `README.md` – project documentation
 
-Completed Tutorials:
-
--Making a Map
-https://www.qgistutorials.com/en/docs/3/making_a_map.html
-
--Working With Projections
-https://www.qgistutorials.com/en/docs/3/working_with_projections.html
-
--Working With Attributes
-https://www.qgistutorials.com/en/docs/3/working_with_attributes.html
-
--Importing Spreadsheets or CSV Files
-https://www.qgistutorials.com/en/docs/3/importing_spreadsheets_csv.html
-
--Basic Vector Styling
-https://www.qgistutorials.com/en/docs/3/basic_vector_styling.html
-
--Basic Raster Styling and Analysis
-https://www.qgistutorials.com/en/docs/3/raster_styling_and_analysis.html
-
--Performing Table Joins
-https://www.qgistutorials.com/en/docs/3/performing_table_joins.html
-
--Performing Spatial Joins
-https://www.qgistutorials.com/en/docs/3/performing_spatial_joins.html
-
--Performing Spatial Queries
-https://www.qgistutorials.com/en/docs/3/performing_spatial_queries.html
-
--Working With Terrain
-https://www.qgistutorials.com/en/docs/3/working_with_terrain.html
-
-
-
-
-Skills Demonstrated:
-
--Loading vector and raster data and building a map project from scratch
-
--Designing a map layout with a title, legend, scale bar, and north arrow, and exporting it
-
--Working with coordinate reference systems (CRS), including on-the-fly reprojection and saving layers in a new projection
-
--Exploring, filtering, and selecting features in the attribute table
-
--Querying data with expressions and the Field Calculator
-
--Importing CSV and spreadsheet data and creating point layers from coordinate columns
-
--Symbolizing vector data with single, categorized, and graduated styles, and adding labels
-
--Styling raster data (singleband pseudocolor, hillshade) and performing basic terrain analysis
-
--Attribute table joins between spatial layers and non-spatial tables
-
--Spatial joins to transfer attributes between layers based on location
-
--Spatial queries to select features by their geometric relationship to other layers
-
--Finding and downloading free elevation data (GMTED2010) from USGS EarthExplorer
-
--Clipping a raster to an area of interest with GDAL's Clip Raster by Extent
-
--Generating hillshade and contour lines from a digital elevation model
-
--Smoothing contour geometries and exporting vector data to KML for viewing in Google Earth
-
-
-
-
-Reflection:
-
-Completing these tutorials made spatial joins and attribute (table) joins much clearer to me. The step-by-step instructions showed how an attribute join links a layer to a table through a shared field, while a spatial join connects features based on where they are located, and seeing both results in the attribute table made the difference concrete. The main challenge was that the version of QGIS I used did not always match the version shown in the tutorials, so some menus, tool names, and dialog layouts looked different from the screenshots. This caused a few small errors, and I had to search the Processing Toolbox or find where a setting had moved in order to finish those steps. Working through those differences taught me to understand what each tool does instead of only following the instructions click by click. I anticipate using these skills in future GIS positions that I may have. The terrain tutorial will especially be helpful with my anticipated area of interest in conservation related GIS. 
+## Reflection
+These tutorials made the difference between attribute joins and spatial joins much clearer to me. An attribute join links a layer to a table through a shared field, while a spatial join connects features by location, and seeing both results in the attribute table made that concrete. The main challenge was that my QGIS version didn't always match the tutorials, so some menus, tool names, and dialogs had moved. Searching the Processing Toolbox to find them taught me to understand what each tool does rather than following instructions click by click. The terrain analysis skills will be especially useful for my interest in conservation-related GIS.
