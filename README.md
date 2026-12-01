@@ -2,7 +2,7 @@
 
 **Student:** Irene Dickinson
 **Course:** GIST 604B – Open Source GIS
-**Module:** [Module 2 – QGIS Desktop GIS]
+**Module:**  2 – QGIS Desktop GIS
 **University of Arizona**
 
 ## Project Description
